@@ -1,6 +1,6 @@
 
 # Do this steps from the command-line:
-# Django documentation can be found at https://www.djangoproject.com/
+Django documentation can be found at https://www.djangoproject.com/
 
 
 
