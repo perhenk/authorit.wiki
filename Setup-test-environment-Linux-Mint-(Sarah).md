@@ -19,7 +19,7 @@ python manage.py makemigrations cbuilder default export
 ## apply the migration
 python manage.py migrate
 
-## crate a super-user
+## create a super-user
 python manage.py createsuperuser
 
 ## start the test environment
